@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vlisson.github.io/Eternity-LitRpg//sitemap.xml
